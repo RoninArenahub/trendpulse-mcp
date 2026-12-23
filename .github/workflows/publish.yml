@@ -9,6 +9,7 @@ permissions:
   id-token: write
 jobs:
   publish:
+    if: github.repository == 'RoninArenahub/trendpulse-mcp' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
