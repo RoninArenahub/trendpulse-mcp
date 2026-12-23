@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RoninArenahub/trendpulse-mcp",
+  "title": "TrendPulse",
+  "description": "Discover three tech trends, weekly acceleration and source links for free. No wallet required.",
+  "version": "0.8.0",
+  "repository": {
+    "url": "https://github.com/RoninArenahub/trendpulse-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://trendpulse-base.onrender.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trendpulse-base.onrender.com/mcp"
+    }
+  ]
+}
